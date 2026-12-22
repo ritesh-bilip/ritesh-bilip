@@ -15,15 +15,15 @@
 - 🌍 Based in **Kolkata, India**  
 - 💼 **Full Stack Developer** with focus on **Backend & AI**  
 - 🎯 Passionate about **Software Engineering + Artificial Intelligence**  
-- 📚 Strong in **DSA (Java)** for MNC-level interviews  
-- 🛠️ Experienced in **Django, DRF, PostgreSQL, WebSockets, Docker, React**  
+- 🛠️ Experienced in **Django, DRF, PostgreSQL, WebSockets, Docker,Machine Learning,RAG**  
 - 🚀 Believer in discipline, deep learning, and building impactful projects  
 
 💡 **Current Focus**  
 - Backend Development (Python Django)  
 - Database Optimization & Design (PostgreSQL)  
 - AI Integration (ML for Smart Apps)  
-- System Design & Scalable Architectures  
+- System Design & Scalable Architectures
+- RUST For AI Agents 
 
 ---
 
@@ -47,7 +47,9 @@
 ![HTML](https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&logo=html5&logoColor=white) 
 ![CSS](https://img.shields.io/badge/CSS-264de4?style=for-the-badge&logo=css3&logoColor=white)  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)  
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white) 
+![RUST](ttps://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
 
 ---
 
